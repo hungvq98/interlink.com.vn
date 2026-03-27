@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Giá trị</title>
+    <meta name="description" content="">
+    <meta name="keywords" content="">
+    <meta name="robots" content="index, follow">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/backdoor.css">
+    <link rel="stylesheet" href="./css/home-clone.css">
+    <link rel="stylesheet" href="./css/update-ui.css">
+    <link rel="icon" type="image/png" href="./assets/images/mona.png">
+</head>
+
+<body>
+    <header class="hd">
+        <div class="hd-top">
+            <div class="hd-top__list">
+                <a href="#" class="hd-top__item iwt">
+                    <span class="icon">
+                        <img src="./assets/images/ic-new-phone.svg" alt="Phone" />
+                    </span>
+                    <p class="txt">Hỗ trợ: 0937 48 18 98</p>
+                </a>
+                <a href="mailto:info@interlink.com.vn" class="hd-top__item iwt">
+                    <span class="icon">
+                        <img src="./assets/images/ic-new-mail.svg" alt="Email" />
+                    </span>
+                    <p class="txt">info@interlink.com.vn</p>
+                </a>
+                <a href="#" class="hd-top__item iwt">
+                    <span class="icon">
+                        <img src="./assets/images/ic-new-pin.svg" alt="Tracking" />
+                    </span>
+                    <p class="txt">Tracking</p>
+                </a>
+                <a href="#" class="hd-top__item iwt">
+                    <span class="icon">
+                        <img src="./assets/images/ic-new-price.svg" alt="Báo giá" />
+                    </span>
+                    <p class="txt">Báo giá</p>
+                </a>
+            </div>
+        </div>
+
+        <div class="hd-wrap">
+            <div class="hd-flex">
+                <div class="col-left">
+                    <div class="hd-group">
+                        <div class="hd-logo">
+                            <a class="custom-logo-link" href="/">
+                                <img src="./assets/images/logo.png" alt="Logo Interlink" />
+                            </a>
+                        </div>
+                        <nav class="hd-nav">
+                            <div class="menu-nav">
+                                <ul class="menu-list">
+                                    <li class="menu-item"><a class="menu-link" href="">Dịch vụ</a></li>
+                                    <li class="menu-item"><a class="menu-link" href="">Về Interlink</a></li>
+                                    <li class="menu-item"><a class="menu-link" href="">Chuyên môn</a></li>
+                                    <li class="menu-item"><a class="menu-link" href="">Tin tức</a></li>
+                                </ul>
+                            </div>
+                        </nav>
+                    </div>
+                </div>
+
+                <div class="col-right">
+                    <div class="hd-action gap16 a-center">
+                        <div class="hd-bot__search">
+                            <label for="search-toggle">
+                                <img src="./assets/images/ic-new-search.svg" alt="Search Icon" />
+                            </label>
+                            <input type="checkbox" id="search-toggle" hidden>
+
+                            <div class="hd-bot__search-drop">
+                                <form action="">
+                                    <span class="hd-bot__search-form">
+                                        <input type="text" placeholder="Tìm kiếm..." />
+                                        <button type="submit">
+                                            <img src="./assets/images/ic-new-search.svg" alt="Submit" />
+                                        </button>
+                                    </span>
+                                </form>
+                            </div>
+                        </div>
+
+                        <div class="b-gr d-flex gap16 a-center">
+                            <div class="hd-lg">
+                                <a href="" class="hd-lg__it active">VI</a>
+                                <a href="" class="hd-lg__it">EN</a>
+                            </div>
+                            <div class="hd-btn" id="hamburger">
+                                <span class="txt">MENU</span>
+                                <span class="ic"><img src="./assets/images/hd-menu-ic.svg" alt="Menu" /></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="mobile-overlay"></div>
+        <div class="mobile">
+            <div class="mobile-close"><i class="fa-solid fa-xmark icon"></i></div>
+            <div class="mobile-con">
+                <div class="mobile-wr">
+                    <nav class="mobile-nav">
+                        <div class="menu-nav">
+                            <ul class="menu-list">
+                                <li class="menu-item dropdown">
+                                    <a class="menu-link" href="">Dịch vụ</a>
+                                    <ul class="sub-menu">
+                                        <li class="menu-item"><a class="menu-link" href="">Vận chuyển đường biển</a>
+                                        </li>
+                                        <li class="menu-item"><a class="menu-link" href="">Vận chuyển hàng không</a>
+                                        </li>
+                                        <li class="menu-item"><a class="menu-link" href="">Dịch vụ hải quan</a></li>
+                                        <li class="menu-item"><a class="menu-link" href="">Cho thuê kho bãi</a></li>
+                                        <li class="menu-item"><a class="menu-link" href="">Hàng nhà Chùa</a></li>
+                                        <li class="menu-item"><a class="menu-link" href="">Vận chuyển nội địa</a></li>
+                                        <li class="menu-item"><a class="menu-link" href="">Dịch vụ chuyển dọn</a></li>
+                                    </ul>
+                                </li>
+                                <li class="menu-item"><a class="menu-link" href="">Interlink</a></li>
+                                <li class="menu-item"><a class="menu-link" href="">Chuyên môn</a></li>
+                                <li class="menu-item"><a class="menu-link" href="">Tin tức</a></li>
+                            </ul>
+                        </div>
+                    </nav>
+                </div>
+
+                <div class="mobile-content">
+                    <div class="mobile-cn">
+                        <a class="mb-link" href="">
+                            <span class="txt">Logistics Knowledge</span>
+                            <span class="icon"><img src="./assets/images/hd-ic (4).svg" alt="" /></span>
+                        </a>
+                        <a class="mb-link" href="">
+                            <span class="txt">Careers</span>
+                            <span class="icon"><img src="./assets/images/hd-ic (5).svg" alt="" /></span>
+                        </a>
+                        <a class="mb-link" href="">
+                            <span class="txt">Contact Us</span>
+                            <span class="icon"><img src="./assets/images/hd-ic (6).svg" alt="" /></span>
+                        </a>
+                    </div>
+                    <div class="mobile-lang t14">
+                        <div class="d-flex j-end">
+                            <a class="t-link active" href="">VN</a>
+                            <a class="t-link" href="">EN</a>
+                        </div>
+                    </div>
+                    <div class="mobile-footer">
+                        <div class="d-flex j-center gap40">
+                            <a class="mb-link" href="tel:0937481898">
+                                <span class="txt fw-6">0937 48 18 98</span>
+                                <span class="icon"><img src="./assets/images/ic-phone.svg" alt="" /></span>
+                            </a>
+                            <a class="mb-link" href="mailto:info@interlink.com.vn">
+                                <span class="txt fw-6">info@interlink.com.vn</span>
+                                <span class="icon"><img src="./assets/images/ic-mail.svg" alt="" /></span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main class="main new-ui">
+        <div class="rmk-bn">
+            <div class="bg">
+                <img src="./assets/images/rmk-bn1.jpg" alt="">
+            </div>
+            <div class="container">
+                <div class="rmk-bn__content">
+                    <div class="rmk-bn__title">
+                        <p class="sub">HỆ GIÁ TRỊ</p>
+                        <h1 class="tt">TƯ TƯỞNG</h1>
+                    </div>
+                    <div class="breadscrumb">
+                        <ul class="breadscrumb-list">
+                            <li class="breadscrumb-item">
+                                <a href="" class="breadscrumb-link">
+                                    <img src="./assets/images/rmk-ic-home.svg" alt="">
+                                </a>
+                            </li>
+                            <li class="breadscrumb-item">
+                                <a href="" class="breadscrumb-link">Về Interlink</a>
+                            </li>
+                            <li class="breadscrumb-item">
+                                <a href="" class="breadscrumb-link">Hệ giá trị tư tưởng</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="abi-py ss-mg">
+            <div class="abi-links"> <a class="t-links active" href="">Về Interlink</a><a class="t-links" href="">Hệ giá
+                    trị tư tưởng</a><a class="t-links" href="">Lịch sử hình thành</a><a class="t-links" href="">Hiệp hội
+                    & Giải thưởng</a></div>
+        </div>
+        <section class="rmk-partner ss-mg-t">
+            <div class="container">
+                <div class="rmk-title-gr center mb-24">
+                    <p class="sub">hệ giá trị tư tưởng của interlink</p>
+                    <h3 class="tt text-ln1">PARTNERSHIP TO SUCCESS <br> ĐỐI TÁC THÀNH CÔNG</h3>
+                </div>
+            </div>
+            <div class="rmk-partner__list">
+                <div class="rmk-partner__item">
+                    <div class="container">
+                        <div class="flex row gap-res">
+                            <div class="left col">
+                                <div class="img">
+                                    <div class="img-inner">
+                                        <img src="./assets/images/rmk-partner1.png" alt="">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="right col">
+                                <div class="wrapper">
+                                    <div class="icon">
+                                        <img src="./assets/images/rmk-ic-partner1.svg" alt="">
+                                    </div>
+                                    <div class="title-gr">
+                                        <p class="title-sub">Tầm nhìn</p>
+                                        <p class="title-normal">Lựa chọn hàng đầu</p>
+                                        <div class="mona-content">
+                                            <p>
+                                                Đến năm 2030, Interlink sẽ nằm trong Top 10 công ty Logistics hàng đầu
+                                                Việt Nam và trở thành thương hiệu số 1 trong tâm trí khách hàng về chất
+                                                lượng và sự tin cậy.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="rmk-partner__item">
+                    <div class="container">
+                        <div class="flex row gap-res">
+                            <div class="left col">
+                                <div class="img">
+                                    <div class="img-inner">
+                                        <img src="./assets/images/rmk-partner2.png" alt="">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="right col">
+                                <div class="wrapper">
+                                    <div class="icon">
+                                        <img src="./assets/images/rmk-ic-partner2.svg" alt="">
+                                    </div>
+                                    <div class="title-gr">
+                                        <p class="title-sub">Sứ mệnh</p>
+                                        <p class="title-normal">Chuyên nghiệp và sáng tạo</p>
+                                        <div class="mona-content">
+                                            <p>
+                                                Đến năm 2030, Interlink sẽ nằm trong Top 10 công ty Logistics hàng đầu
+                                                Việt Nam và trở thành thương hiệu số 1 trong tâm trí khách hàng về chất
+                                                lượng và sự tin cậy.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="rmk-partner__item">
+                    <div class="container">
+                        <div class="flex row gap-res">
+                            <div class="left col">
+                                <div class="img">
+                                    <div class="img-inner">
+                                        <img src="./assets/images/rmk-partner3.png" alt="">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="right col">
+                                <div class="wrapper">
+                                    <div class="icon">
+                                        <img src="./assets/images/rmk-ic-partner3.svg" alt="">
+                                    </div>
+                                    <div class="title-gr">
+                                        <p class="title-sub">Lẽ sống</p>
+                                        <p class="title-normal">Kết nối giao thương</p>
+                                        <div class="mona-content">
+                                            <p>
+                                                Đến năm 2030, Interlink sẽ nằm trong Top 10 công ty Logistics hàng đầu
+                                                Việt Nam và trở thành thương hiệu số 1 trong tâm trí khách hàng về chất
+                                                lượng và sự tin cậy.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="rmk-partner__item">
+                    <div class="container">
+                        <div class="flex row gap-res">
+                            <div class="left col">
+                                <div class="img">
+                                    <div class="img-inner">
+                                        <img src="./assets/images/rmk-partner4.png" alt="">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="right col">
+                                <div class="wrapper">
+                                    <div class="icon">
+                                        <img src="./assets/images/rmk-ic-partner4.svg" alt="">
+                                    </div>
+                                    <div class="title-gr">
+                                        <p class="title-sub">triết lý kinh doanh</p>
+                                        <p class="title-normal">Bền vững và chuyên nghiệp</p>
+                                        <div class="mona-content">
+                                            <p>
+                                                Đến năm 2030, Interlink sẽ nằm trong Top 10 công ty Logistics hàng đầu
+                                                Việt Nam và trở thành thương hiệu số 1 trong tâm trí khách hàng về chất
+                                                lượng và sự tin cậy.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="abv">
+                <div class="abv-group">
+                    <div class="abv-it">
+                        <div class="container">
+                            <div class="abv-inner">
+                                <div class="abv-panel">
+                                    <div class="t-head center">
+                                        <div class="icon">
+                                            <img src="./assets/images/rmk-ic-partner1.svg" alt="">
+                                        </div>
+                                        <div class="title-gr">
+                                            <p class="title-sub">giá trị cốt lõi</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="abv-core" data-aos="fade-up">
+                                    <div class="b-main">
+                                        <div class="b-list">
+                                            <div class="b-box x1">
+                                                <div class="t-text fw-6">Trung thực</div>
+                                                <div class="t-des">Chuẩn hoá quy trình, cam kết dịch vụ đạt chuẩn cao
+                                                    nhất</div>
+                                            </div>
+                                            <div class="b-box x2">
+                                                <div class="t-text fw-6">Tận tâm</div>
+                                                <div class="t-des">Minh bạch và chân thành trong mọi giao dịch và mối
+                                                    quan hệ.</div>
+                                            </div>
+                                            <div class="b-box x3">
+                                                <div class="t-text fw-6">Chuyên nghiệp</div>
+                                                <div class="t-des">Chủ động và tận tụy trong phục vụ khách hàng & hỗ trợ
+                                                    đồng đội</div>
+                                            </div>
+                                            <div class="b-box x4">
+                                                <div class="t-text fw-6">Sáng tạo</div>
+                                                <div class="t-des">Linh hoạt và đổi mới không ngừng để tối ưu giải pháp
+                                                    logistics cho khách hàng.</div>
+                                            </div>
+                                        </div>
+                                        <div class="b-img">
+                                            <div class="abv-slider slideAbvSw">
+                                                <div class="b-sw">
+                                                    <div class="swiper-container">
+                                                        <div class="swiper rows">
+                                                            <div class="swiper-wrapper">
+                                                                <div class="swiper-slide col"><img
+                                                                        src="./assets/images/abv-core.jpg" alt="" />
+                                                                </div>
+                                                                <div class="swiper-slide col"><img
+                                                                        src="./assets/images/rmk-core-img.jpg" alt="" />
+                                                                </div>
+                                                                <div class="swiper-slide col"><img
+                                                                        src="./assets/images/abv-core.jpg" alt="" />
+                                                                </div>
+                                                                <div class="swiper-slide col"><img
+                                                                        src="./assets/images/rmk-core-img.jpg" alt="" />
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="sec-hct ss-pd">
+            <div class="hct-bg"> <img src="./assets/images/rmk-contact-bg.jpg" alt="" />
+            </div>
+            <div class="container">
+                <div class="hct">
+                    <div class="hct-wrap">
+                        <div class="hct-row row">
+                            <div class="col col-6">
+                                <div class="hct-panel">
+                                    <div class="title-gr white">
+                                        <p class="title-sub">Liên hệ</p>
+                                        <p class="title-normal">Liên hệ chúng tôi để được báo giá trong hôm nay</p>
+                                        <div class="mona-content">
+                                            <p>
+                                                Vui lòng liên hệ với chúng tôi để được tư vấn về dịch vụ, giá cả hoặc
+                                                hợp tác kinh doanh.
+                                            </p>
+                                        </div>
+                                    </div>
+                                    <a class="b-phone iwt" href=""> <span class="icon"> <img
+                                                src="./assets/images/ic-phone.svg" alt="" /></span><span
+                                            class="txt">0937 48 18 98</span></a>
+                                </div>
+                            </div>
+                            <div class="col col-6">
+                                <div class="hct-form">
+                                    <form action="">
+                                        <div class="form-list row">
+                                            <div class="col form-ip"> <span class="text">Họ và Tên</span>
+                                                <input type="text" placeholder="Nhập họ và tên" />
+                                            </div>
+                                            <div class="col col-6 form-ip"> <span class="text">Email</span>
+                                                <input type="text" placeholder="Nhập họ và tên" />
+                                            </div>
+                                            <div class="col col-6 form-ip"> <span class="text">Số điện thoại</span>
+                                                <input type="text" placeholder="Nhập số điện thoại" />
+                                            </div>
+                                            <div class="col form-ip"> <span class="text">Loại dịch vụ</span>
+                                                <div class="b-select">
+                                                    <select class="re-select-main" name="">
+                                                        <option value="">Chọn loại dịch vụ</option>
+                                                        <option value="">Chọn loại dịch vụ</option>
+                                                    </select>
+                                                </div>
+                                            </div>
+                                            <div class="col form-ip"> <span class="text">Nội dung</span>
+                                                <textarea name="" placeholder="Nhập nội dung"></textarea>
+                                            </div>
+                                        </div>
+                                        <div class="b-submit"> <a class="btn m-left white" href=""><span
+                                                    class="inner">XÁC NHẬN</span><i
+                                                    class="fa-light fa-arrow-right icon"></i></a>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="ft">
+        <div class="container">
+            <div class="ft-wrap">
+                <div class="ft-head">
+                    <div class="ft-head">
+                        <div class="ft-logo"> <a class="custom-logo-link" href=""><img src="./assets/images/logo.png"
+                                    alt="" /></a></div>
+                        <div class="t-text">PARTNERSHIP TO SUCCESS</div>
+                        <div class="ft-sc"> <span class="txt">THEO DÕI CHÚNG TÔI TẠI </span>
+                            <div class="mxh-social"><a class="i-link" href=""><img
+                                        src="./assets/images/mxh-link (1).svg" alt="" /></a><a class="i-link"
+                                    href=""><img src="./assets/images/mxh-link (2).svg" alt="" /></a><a class="i-link"
+                                    href=""><img src="./assets/images/mxh-link (3).svg" alt="" /></a><a class="i-link"
+                                    href=""><img src="./assets/images/mxh-link (4).svg" alt="" /></a><a class="i-link"
+                                    href=""><img src="./assets/images/mxh-link (5).svg" alt="" /></a><a class="i-link"
+                                    href=""><img src="./assets/images/mxh-link (6).svg" alt="" /></a>
+                            </div>
+                        </div>
+                        <div class="ft-cn"> <a class="t-link" href=""><span class="icon"> <img
+                                        src="./assets/images/ic-phone.svg" alt="" /></span><span class="txt">0937 48 18
+                                    98</span></a><a class="t-link" href=""><span class="icon"> <img
+                                        src="./assets/images/ic-mail.svg" alt="" /></span><span
+                                    class="txt">info@interlink.com.vn</span></a></div>
+                    </div>
+                    <div class="ft-address">
+                        <div class="ft-address-item iwt"> <span class="icon"> <img src="./assets/images/ic-location.svg"
+                                    alt="" /></span>
+                            <div class="t-gr"><span class="txt fw-7 c-sec">Trụ sở chính - Thành phố Hồ Chí Minh
+                                </span><a class="t-link txt" href="">Số 42 - 42A, Đường 57-TML, Phường Thạnh Mỹ Lợi, TP
+                                    Thủ Đức, TP Hồ Chí Minh</a></div>
+                        </div>
+                        <div class="ft-address-item iwt"> <span class="icon"> <img src="./assets/images/ic-location.svg"
+                                    alt="" /></span>
+                            <div class="t-gr"><span class="txt fw-7 c-sec">Chi nhánh Đà Nẵng:</span><a
+                                    class="t-link txt" href="">Số 2 đường 30-4, Phường Hòa Cường Bắc, Quận Hải Châu,
+                                    Thành phố Đà Nẵng</a></div>
+                        </div>
+                        <div class="ft-address-item iwt"> <span class="icon"> <img src="./assets/images/ic-location.svg"
+                                    alt="" /></span>
+                            <div class="t-gr"> <span class="txt fw-7 c-sec">Chi nhánh Hải Phòng:</span><a
+                                    class="t-link txt" href="">2/16D Trung Hành 5, Lê Hồng Phong,Đằng Lâm, Hải An, Thành
+                                    phố Hải Phòng</a></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="ft-body">
+                    <div class="ft-row row">
+                        <div class="col col-3">
+                            <div class="ft-box"> <span class="t-head">Dịch vụ</span>
+                                <div class="ft-nav">
+                                    <ul class="menu">
+                                        <li><a href="">Vận chuyển đường biển</a></li>
+                                        <li><a href="">Vận chuyển hàng không</a></li>
+                                        <li><a href="">Dịch vụ hải quan</a></li>
+                                        <li><a href="">Cho thuê kho bãi</a></li>
+                                        <li><a href="">Hàng nhà Chùa</a></li>
+                                        <li><a href="">Vận chuyển nội địa</a></li>
+                                        <li> <a href="">Dịch vụ chuyển dọn</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col col-3">
+                            <div class="ft-box"> <span class="t-head">Interlink</span>
+                                <div class="ft-nav">
+                                    <ul class="menu">
+                                        <li><a href="">Về Interlink</a></li>
+                                        <li><a href="">Tầm nhìn & Sứ mệnh</a></li>
+                                        <li><a href="">Thông điệp CEO</a></li>
+                                        <li><a href="">Lịch sử</a></li>
+                                        <li><a href="">Giải thưởng & Chứng nhận</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col col-3">
+                            <div class="ft-box"> <span class="t-head">Chuyên môn</span>
+                                <div class="ft-nav">
+                                    <ul class="menu">
+                                        <li><a href="">Nghiên cứu điển hình</a></li>
+                                        <li><a href="">Dự án</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col col-3">
+                            <div class="ft-box"> <span class="t-head">Tin tức</span>
+                                <div class="ft-nav">
+                                    <ul class="menu">
+                                        <li><a href="">Tin tức ngành</a></li>
+                                        <li><a href="">Tin Interlink</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer><a class="sc-quote" href=""> <span class="icon"> <img src="./assets/images/ic-doc.svg"
+                alt="" /></span><span class="txt">Get a Quote </span><span class="icon"> <img
+                src="./assets/images/ic-ar.svg" alt="" /></span></a>
+    <div class="sc-fixed"><a class="ic-link" href=""><img src="./assets/images/ic-fb2.svg" alt="" /></a><a
+            class="ic-link" href=""><img src="./assets/images/ic-phone2.svg" alt="" /></a></div>
+    <div class="progress-wrap backToTop">
+        <svg class="progress-circle svg-content" width="100%" height="100%" viewbox="-1 -1 102 102">
+            <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98"></path>
+        </svg>
+    </div>
+    <script src="./assets/library/jquery/jquery.js"></script>
+    <script src="./assets/library/swiper/swiper-bundle.min.js"></script>
+    <script src="./assets/library/aos/aos.js"></script>
+    <script src="./assets/library/select2/select2.min.js"></script>
+    <script src="./assets/library/jquery/jquery-migrate.js"></script>
+    <script src="./assets/library/smoothscroll/SmoothScroll.min.js"></script>
+    <script src="./assets/library/fancybox/fancybox.umd.js"></script>
+    <script src="./assets/library/gsap/gsap.min.js"></script>
+    <script src="./assets/library/gsap/ScrollTrigger.min.js"></script>
+    <script src="./js/main.js" type="module"></script>
+</body>
+
+</html>
